@@ -1,0 +1,1987 @@
+[
+  {
+    "id": "qwen3-1.7b",
+    "name": "Qwen3 1.7B",
+    "family": "Qwen3",
+    "description": "Ultra-light 1.7B model for instant summaries, quick Q&A, and CPU-only laptops.",
+    "sizeMb": 1830,
+    "hfUrl": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q8_0.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:1.7b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "llama-3.2-3b-abliterated",
+    "name": "Llama 3.2 3B Abliterated",
+    "family": "Llama 3.2",
+    "description": "Compact uncensored 3B model that runs fast on any laptop with 4 GB VRAM or 8 GB RAM.",
+    "sizeMb": 2020,
+    "hfUrl": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-uncensored-GGUF/resolve/main/Llama-3.2-3B-Instruct-uncensored-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "llama3.2:3b",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen3-4b",
+    "name": "Qwen3 4B",
+    "family": "Qwen3",
+    "description": "Fast 4B reasoning and coding model with switchable thinking traces for entry-level GPUs.",
+    "sizeMb": 2620,
+    "hfUrl": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:4b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "coding",
+      "reasoning",
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "gemma-3-4b-vision",
+    "name": "Gemma 3 4B Vision",
+    "family": "Gemma 3",
+    "description": "Lightweight multimodal 4B model for reading screenshots, photos, and documents on 4-6 GB GPUs.",
+    "sizeMb": 3180,
+    "hfUrl": "https://huggingface.co/bartowski/google_gemma-3-4b-it-GGUF/resolve/main/google_gemma-3-4b-it-Q4_K_M.gguf",
+    "mmprojUrl": "https://huggingface.co/bartowski/google_gemma-3-4b-it-GGUF/resolve/main/mmproj-google_gemma-3-4b-it-f16.gguf",
+    "ollamaTag": "gemma3:4b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "vision",
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "llama-3.1-8b-abliterated",
+    "name": "Llama 3.1 8B Abliterated",
+    "family": "Llama 3.1",
+    "description": "Uncensored 8B general-purpose model with orthogonalized refusal directions for open-ended local work.",
+    "sizeMb": 4920,
+    "hfUrl": "https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF/resolve/main/meta-llama-3.1-8b-instruct-abliterated.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mannix/llama3.1-8b-abliterated:q4_k_m",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "general"
+    ]
+  },
+  {
+    "id": "hermes-3-8b",
+    "name": "Hermes 3 8B",
+    "family": "Hermes 3",
+    "description": "Steerable assistant tuned for structured tool calling, roleplay, and long-horizon instruction following.",
+    "sizeMb": 4920,
+    "hfUrl": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/resolve/main/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "hermes3:8b",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "general"
+    ]
+  },
+  {
+    "id": "dolphin-3-llama3.1-8b",
+    "name": "Dolphin 3.0 Llama 3.1 8B",
+    "family": "Dolphin 3",
+    "description": "Community-favorite uncensored 8B model built for direct answers, coding, and agentic tool use.",
+    "sizeMb": 4920,
+    "hfUrl": "https://huggingface.co/bartowski/Dolphin3.0-Llama3.1-8B-GGUF/resolve/main/Dolphin3.0-Llama3.1-8B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "dolphin3:8b",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "coding",
+      "general"
+    ]
+  },
+  {
+    "id": "qwen3-coder-8b",
+    "name": "Qwen3 Coder 8B",
+    "family": "Qwen3",
+    "description": "Code-specialized 8B model optimized for multi-file edits, diffs, shell workflows, and repository reasoning.",
+    "sizeMb": 5030,
+    "hfUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:8b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "coding",
+      "reasoning",
+      "general"
+    ]
+  },
+  {
+    "id": "qwen3-vl-8b-abliterated",
+    "name": "Qwen3-VL 8B Abliterated",
+    "family": "Qwen3-VL",
+    "description": "Uncensored multimodal vision-language model capable of reading screenshots, diagrams, and documents locally.",
+    "sizeMb": 5280,
+    "hfUrl": "https://huggingface.co/mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF/resolve/main/Qwen3-VL-8B-Instruct-abliterated.Q4_K_M.gguf",
+    "mmprojUrl": "https://huggingface.co/mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF/resolve/main/Qwen3-VL-8B-Instruct-abliterated.mmproj-Q8_0.gguf",
+    "ollamaTag": "qwen2.5vl:7b",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "vision",
+      "general"
+    ]
+  },
+  {
+    "id": "deepseek-r1-distill-8b",
+    "name": "DeepSeek R1 Distill 8B",
+    "family": "DeepSeek R1",
+    "description": "Reasoning-focused 8B distilled model that emits step-by-step thinking traces for math and code tasks.",
+    "sizeMb": 4920,
+    "hfUrl": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/main/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek-r1:8b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": false,
+    "tags": [
+      "coding",
+      "reasoning",
+      "general"
+    ]
+  },
+  {
+    "id": "gemma-3-12b",
+    "name": "Gemma 3 12B",
+    "family": "Gemma 3",
+    "description": "High-quality 12B multimodal model with strong writing, summarization, and visual understanding.",
+    "sizeMb": 7300,
+    "hfUrl": "https://huggingface.co/bartowski/google_gemma-3-12b-it-GGUF/resolve/main/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "mmprojUrl": "https://huggingface.co/bartowski/google_gemma-3-12b-it-GGUF/resolve/main/mmproj-google_gemma-3-12b-it-f16.gguf",
+    "ollamaTag": "gemma3:12b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "vision",
+      "general"
+    ]
+  },
+  {
+    "id": "gemma-3-12b-abliterated",
+    "name": "Gemma 3 12B Abliterated",
+    "family": "Gemma 3",
+    "description": "Uncensored 12B multimodal build for creative writing, vision tasks, and direct analysis on 8-12 GB GPUs.",
+    "sizeMb": 7300,
+    "hfUrl": "https://huggingface.co/bartowski/mlabonne_gemma-3-12b-it-abliterated-GGUF/resolve/main/mlabonne_gemma-3-12b-it-abliterated-Q4_K_M.gguf",
+    "mmprojUrl": "https://huggingface.co/bartowski/mlabonne_gemma-3-12b-it-abliterated-GGUF/resolve/main/mmproj-mlabonne_gemma-3-12b-it-abliterated-f16.gguf",
+    "ollamaTag": "gemma3:12b",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "uncensored",
+      "vision",
+      "general"
+    ]
+  },
+  {
+    "id": "mistral-nemo-12b",
+    "name": "Mistral Nemo 12B",
+    "family": "Mistral",
+    "description": "12B workhorse model with a 128K context window suited for long-document analysis and tool use.",
+    "sizeMb": 7480,
+    "hfUrl": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/main/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mistral-nemo:12b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "coding"
+    ]
+  },
+  {
+    "id": "qwen3-14b-abliterated",
+    "name": "Qwen3 14B Abliterated",
+    "family": "Qwen3",
+    "description": "Strong 14B uncensored model balancing deep reasoning, coding accuracy, and native tool calling on 12 GB GPUs.",
+    "sizeMb": 9000,
+    "hfUrl": "https://huggingface.co/Qwen/Qwen3-14B-GGUF/resolve/main/Qwen3-14B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:14b",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "coding",
+      "reasoning",
+      "general"
+    ]
+  },
+  {
+    "id": "deepseek-r1-distill-14b",
+    "name": "DeepSeek R1 Distill 14B",
+    "family": "DeepSeek R1",
+    "description": "Mid-sized 14B reasoning model delivering stronger math, logic, and multi-step code debugging on 12 GB GPUs.",
+    "sizeMb": 9000,
+    "hfUrl": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF/resolve/main/DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek-r1:14b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": false,
+    "tags": [
+      "reasoning",
+      "coding",
+      "general"
+    ]
+  },
+  {
+    "id": "mistral-small-24b-abliterated",
+    "name": "Mistral Small 24B Abliterated",
+    "family": "Mistral Small",
+    "description": "24B uncensored desktop model with low-latency instruction following and tool support for 16-24 GB GPUs.",
+    "sizeMb": 14400,
+    "hfUrl": "https://huggingface.co/bartowski/huihui-ai_Mistral-Small-24B-Instruct-2501-abliterated-GGUF/resolve/main/huihui-ai_Mistral-Small-24B-Instruct-2501-abliterated-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mistral-small:24b",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "coding",
+      "general"
+    ]
+  },
+  {
+    "id": "gemma-3-27b-abliterated",
+    "name": "Gemma 3 27B Abliterated",
+    "family": "Gemma 3",
+    "description": "Flagship 27B uncensored multimodal model for high-end 24 GB GPUs with rich writing and vision fidelity.",
+    "sizeMb": 16600,
+    "hfUrl": "https://huggingface.co/bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF/resolve/main/mlabonne_gemma-3-27b-it-abliterated-Q4_K_M.gguf",
+    "mmprojUrl": "https://huggingface.co/bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF/resolve/main/mmproj-mlabonne_gemma-3-27b-it-abliterated-f16.gguf",
+    "ollamaTag": "gemma3:27b",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "uncensored",
+      "vision",
+      "general"
+    ]
+  },
+  {
+    "id": "qwen3-30b-a3b-moe",
+    "name": "Qwen3 30B-A3B MoE",
+    "family": "Qwen3 MoE",
+    "description": "30B Mixture-of-Experts with only 3B active parameters per token for workstation speed and coding power.",
+    "sizeMb": 18600,
+    "hfUrl": "https://huggingface.co/Qwen/Qwen3-30B-A3B-GGUF/resolve/main/Qwen3-30B-A3B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:30b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "coding",
+      "reasoning",
+      "general"
+    ]
+  },
+  {
+    "id": "qwen2.5-coder-32b",
+    "name": "Qwen2.5 Coder 32B",
+    "family": "Qwen2.5 Coder",
+    "description": "Heavyweight 32B coding specialist for large codebase refactoring and complex tests on 24 GB+ GPUs.",
+    "sizeMb": 19850,
+    "hfUrl": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/main/qwen2.5-coder-32b-instruct-q4_k_m.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen2.5-coder:32b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "coding",
+      "general"
+    ]
+  },
+  {
+    "id": "llama-3.3-70b-abliterated",
+    "name": "Llama 3.3 70B Abliterated",
+    "family": "Llama 3.3",
+    "description": "Frontier-class 70B uncensored local model for 48 GB+ VRAM or high-RAM multi-GPU workstations.",
+    "sizeMb": 42500,
+    "hfUrl": "https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF/resolve/main/Llama-3.3-70B-Instruct-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "llama3.3:70b",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "uncensored",
+      "reasoning",
+      "coding",
+      "general"
+    ]
+  },
+  {
+    "id": "deepseek-r1-distill-70b",
+    "name": "DeepSeek R1 Distill 70B",
+    "family": "DeepSeek R1",
+    "description": "Workstation 70B deep-thinking model for hard architecture, mathematics, and research workflows.",
+    "sizeMb": 42500,
+    "hfUrl": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-70B-GGUF/resolve/main/DeepSeek-R1-Distill-Llama-70B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek-r1:70b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": false,
+    "tags": [
+      "reasoning",
+      "coding",
+      "general"
+    ]
+  },
+  {
+    "id": "qwen3-4b-abliterated",
+    "name": "Qwen3 4B Abliterated",
+    "family": "Qwen3 4B",
+    "description": "Open-weight mid-size uncensored, vision, reasoning, tool-calling model (5.0 GB GGUF) for local inference.",
+    "sizeMb": 5120,
+    "hfUrl": "https://huggingface.co/mradermacher/Qwen3.5-9B-abliterated-GGUF/resolve/main/Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:4b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "gpt-oss-20b-abliterated",
+    "name": "GPT-OSS 20B Abliterated",
+    "family": "GPT-OSS 20B",
+    "description": "Open-weight desktop uncensored, tool-calling model (13.0 GB GGUF) for local inference.",
+    "sizeMb": 13312,
+    "hfUrl": "https://huggingface.co/bartowski/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-GGUF/resolve/main/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gpt:oss:20b:abliterated",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b-uncensored",
+    "name": "Qwen 3.8 27B Uncensored",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (17.8 GB GGUF) for local inference.",
+    "sizeMb": 18227,
+    "hfUrl": "https://huggingface.co/bartowski/orcarouter_Qwen3.8-27B-Uncensored-GGUF/resolve/main/orcarouter_Qwen3.8-27B-Uncensored-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b:uncensored",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b-abliterated",
+    "name": "Qwen 3.8 27B Abliterated",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (16.8 GB GGUF) for local inference.",
+    "sizeMb": 17203,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF/resolve/main/Huihui-Qwen3.8-27B-abliterated-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-6-35b-moe-abliterated-heretic",
+    "name": "Qwen 3.6 35B MoE Abliterated Heretic",
+    "family": "Qwen 3.6",
+    "description": "Open-weight workstation uncensored, vision, reasoning, tool-calling model (21.0 GB GGUF) for local inference.",
+    "sizeMb": 21504,
+    "hfUrl": "https://huggingface.co/Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-GGUF/resolve/main/Qwen3.6-35B-A3B-Abliterated-Heretic-Q4_K_M/Qwen3.6-35B-A3B-Abliterated-Heretic-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:6:35b:moe:abliterated:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "gemma-4-31b-unfiltered",
+    "name": "Gemma 4 31B Unfiltered",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop uncensored, vision, tool-calling model (17.0 GB GGUF) for local inference.",
+    "sizeMb": 17408,
+    "hfUrl": "https://huggingface.co/TrevorJS/gemma-4-31B-it-uncensored-GGUF/resolve/main/gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:31b:unfiltered",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-26b-moe-heretic",
+    "name": "Gemma 4 26B MoE Heretic",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop uncensored, vision, tool-calling model (16.0 GB GGUF) for local inference.",
+    "sizeMb": 16384,
+    "hfUrl": "https://huggingface.co/nohurry/gemma-4-26B-A4B-it-heretic-GUFF/resolve/main/gemma-4-26b-a4b-it-heretic.q4_k_m.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:26b:moe:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "gemma-4-31b-heretic",
+    "name": "Gemma 4 31B Heretic",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop uncensored, vision, tool-calling model (17.0 GB GGUF) for local inference.",
+    "sizeMb": 17408,
+    "hfUrl": "https://huggingface.co/Stabhappy/gemma-4-31B-it-heretic-Gguf/resolve/main/coder3101_gemma_4_31b_it_heretic-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:31b:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-31b-abliterated",
+    "name": "Gemma 4 31B Abliterated",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop uncensored, vision, tool-calling model (17.0 GB GGUF) for local inference.",
+    "sizeMb": 17408,
+    "hfUrl": "https://huggingface.co/LiconStudio/Gemma-4-31B-it-abliterated-GGUF/resolve/main/gemma-4-31B-it-abliterated-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:31b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "glm-4-7-flash-heretic-q4",
+    "name": "GLM 4.7 Flash Heretic Q4",
+    "family": "GLM 4.7",
+    "description": "Open-weight desktop uncensored, reasoning, tool-calling model (19.0 GB GGUF) for local inference.",
+    "sizeMb": 19456,
+    "hfUrl": "https://huggingface.co/DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF/resolve/main/GLM-4.7-Flash-Uncen-Hrt-NEO-CODE-MAX-imat-D_AU-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "glm:4:7:flash:heretic:q4",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b-heretic",
+    "name": "Qwen 3.8 27B Heretic",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (16.6 GB GGUF) for local inference.",
+    "sizeMb": 16998,
+    "hfUrl": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/resolve/main/RVN-Q4_K_M-multilingual.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "gemma-4-12b-heretic",
+    "name": "Gemma 4 12B Heretic",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size uncensored, vision, tool-calling model (7.4 GB GGUF) for local inference.",
+    "sizeMb": 7578,
+    "hfUrl": "https://huggingface.co/culturerevolt/gemma-4-12b-heretic-abliterated-GGUF/resolve/main/gemma-4-12b-heretic-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:12b:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "qwen-2-5-7b-abliterated",
+    "name": "Qwen 2.5 7B Abliterated",
+    "family": "Qwen 2.5",
+    "description": "Open-weight mid-size uncensored, tool-calling model (5.0 GB GGUF) for local inference.",
+    "sizeMb": 5120,
+    "hfUrl": "https://huggingface.co/QuantFactory/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/resolve/main/Qwen2.5-7B-Instruct-abliterated-v2.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:2:5:7b:abliterated",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored"
+    ]
+  },
+  {
+    "id": "qwen-3-6-40b-deckard-heretic",
+    "name": "Qwen 3.6 40B Deckard Heretic",
+    "family": "Qwen 3.6",
+    "description": "Open-weight workstation uncensored, vision, reasoning, tool-calling model (23.0 GB GGUF) for local inference.",
+    "sizeMb": 23552,
+    "hfUrl": "https://huggingface.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF/resolve/main/Qwen3.6-40B-Deck-Opus-NEO-CODE-HERE-2T-OT-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:6:40b:deckard:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-6-27b-heretic-finetune",
+    "name": "Qwen 3.6 27B Heretic Finetune",
+    "family": "Qwen 3.6",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (16.0 GB GGUF) for local inference.",
+    "sizeMb": 16384,
+    "hfUrl": "https://huggingface.co/DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF/resolve/main/Qwen3.6-27B-NEO-CODE-HERE-2T-OT-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:6:27b:heretic:finetune",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-6-27b-abliterated",
+    "name": "Qwen 3.6 27B Abliterated",
+    "family": "Qwen 3.6",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (16.0 GB GGUF) for local inference.",
+    "sizeMb": 16384,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated-MTP-GGUF/resolve/main/Huihui-Qwen3.6-27B-abliterated-ggml-model-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:6:27b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-6-35b-moe-opus-abliterated",
+    "name": "Qwen 3.6 35B MoE Opus Abliterated",
+    "family": "Qwen 3.6",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (20.0 GB GGUF) for local inference.",
+    "sizeMb": 20480,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated-MTP-GGUF/resolve/main/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated-ggml-model-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:6:35b:moe:opus:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwythos-9b-mythos-abliterated",
+    "name": "Qwythos 9B Mythos Abliterated",
+    "family": "Qwythos 9B",
+    "description": "Open-weight mid-size uncensored, vision, tool-calling model (5.4 GB GGUF) for local inference.",
+    "sizeMb": 5530,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-GGUF/resolve/main/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwythos:9b:mythos:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-12b-abliterated",
+    "name": "Gemma 4 12B Abliterated",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size uncensored, vision model (6.9 GB GGUF) for local inference.",
+    "sizeMb": 7066,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-GGUF/resolve/main/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:12b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "agents-a1-abliterated",
+    "name": "Agents A1 Abliterated",
+    "family": "Agents A1",
+    "description": "Open-weight desktop uncensored, vision, tool-calling model (20.0 GB GGUF) for local inference.",
+    "sizeMb": 20480,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-Agents-A1-abliterated-GGUF/resolve/main/Agents-A1-abliterated-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "agents:a1:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "rocinante-xl-16b",
+    "name": "Rocinante XL 16B",
+    "family": "Rocinante XL",
+    "description": "Open-weight mid-size general-purpose model (9.1 GB GGUF) for local inference.",
+    "sizeMb": 9318,
+    "hfUrl": "https://huggingface.co/TheDrummer/Rocinante-XL-16B-v1-GGUF/resolve/main/Rocinante-XL-16B-v1a-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "rocinante:xl:16b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": false,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "deepseek-v4-flash-0731-abliterated",
+    "name": "DeepSeek V4 Flash 0731 Abliterated",
+    "family": "DeepSeek V4",
+    "description": "Open-weight workstation uncensored, reasoning, tool-calling model (86.7 GB GGUF) for local inference.",
+    "sizeMb": 88801,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF/resolve/main/DeepSeek-V4-Flash-Q2-0731.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek:v4:flash:0731:abliterated",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "deepseek-v4-flash-0731-abliterated-q4-k",
+    "name": "DeepSeek V4 Flash 0731 Abliterated Q4_K",
+    "family": "DeepSeek V4",
+    "description": "Open-weight workstation uncensored, reasoning, tool-calling model (164.6 GB GGUF) for local inference.",
+    "sizeMb": 168581,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF/resolve/main/DeepSeek-V4-Flash-Q4_K-0731.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek:v4:flash:0731:abliterated:q4:k",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "glm-5-2-abliterated",
+    "name": "GLM 5.2 Abliterated",
+    "family": "GLM 5.2",
+    "description": "Open-weight workstation uncensored, reasoning, tool-calling model (356.0 GB GGUF) for local inference.",
+    "sizeMb": 364544,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-GLM-5.2-abliterated-GGUF/resolve/main/UD-Q3_K_M/GLM-5.2-UD-Q3_K_M-00001-of-00009.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "glm:5:2:abliterated",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b-hauhaucs-aggressive",
+    "name": "Qwen 3.8 27B HauhauCS Aggressive",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (15.7 GB GGUF) for local inference.",
+    "sizeMb": 16087,
+    "hfUrl": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF/resolve/main/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-IQ4_XS.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b:hauhaucs:aggressive",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b-hauhaucs-aggressive-q4-k-p",
+    "name": "Qwen 3.8 27B HauhauCS Aggressive Q4_K_P",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop uncensored, vision, reasoning, tool-calling model (17.9 GB GGUF) for local inference.",
+    "sizeMb": 18350,
+    "hfUrl": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF/resolve/main/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b:hauhaucs:aggressive:q4:k:p",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "gemma-4-12b-qat-hauhaucs",
+    "name": "Gemma 4 12B QAT HauhauCS",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size uncensored, vision model (7.4 GB GGUF) for local inference.",
+    "sizeMb": 7557,
+    "hfUrl": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced/resolve/main/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:12b:qat:hauhaucs",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-e4b-hauhaucs",
+    "name": "Gemma 4 E4B HauhauCS",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size uncensored, vision model (5.3 GB GGUF) for local inference.",
+    "sizeMb": 5468,
+    "hfUrl": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive/resolve/main/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:e4b:hauhaucs",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-e2b-abliterated",
+    "name": "Gemma 4 E2B Abliterated",
+    "family": "Gemma 4",
+    "description": "Open-weight compact uncensored, vision model (3.4 GB GGUF) for local inference.",
+    "sizeMb": 3502,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-GGUF/resolve/main/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:e2b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "gemma-4-31b-qat-abliterated",
+    "name": "Gemma 4 31B QAT Abliterated",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop uncensored, vision model (18.7 GB GGUF) for local inference.",
+    "sizeMb": 19139,
+    "hfUrl": "https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-qat-q4_0-unquantized-abliterated-GGUF/resolve/main/Huihui-gemma-4-31B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:31b:qat:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "ornith-1-5-9b-uncensored",
+    "name": "Ornith 1.5 9B Uncensored",
+    "family": "Ornith 1.5",
+    "description": "Open-weight mid-size uncensored, vision, tool-calling model (5.6 GB GGUF) for local inference.",
+    "sizeMb": 5765,
+    "hfUrl": "https://huggingface.co/mradermacher/Ornith-1.5-9B-uncensored-GGUF/resolve/main/Ornith-1.5-9B-uncensored.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ornith:1:5:9b:uncensored",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision"
+    ]
+  },
+  {
+    "id": "ornith-1-5-35b-moe-abliterated",
+    "name": "Ornith 1.5 35B MoE Abliterated",
+    "family": "Ornith 1.5",
+    "description": "Open-weight workstation uncensored, vision, tool-calling model (21.7 GB GGUF) for local inference.",
+    "sizeMb": 22231,
+    "hfUrl": "https://huggingface.co/mradermacher/Huihui-Ornith-1.5-35B-A3B-abliterated-GGUF/resolve/main/Huihui-Ornith-1.5-35B-A3B-abliterated.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ornith:1:5:35b:moe:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen-3-5-9b-defiant-fable-heretic",
+    "name": "Qwen 3.5 9B Defiant Fable Heretic",
+    "family": "Qwen 3.5",
+    "description": "Open-weight mid-size uncensored, vision, reasoning model (6.4 GB GGUF) for local inference.",
+    "sizeMb": 6554,
+    "hfUrl": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/resolve/main/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ4_XS.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:5:9b:defiant:fable:heretic",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-5-9b-defiant-fable-heretic-q4-k-m",
+    "name": "Qwen 3.5 9B Defiant Fable Heretic Q4_K_M",
+    "family": "Qwen 3.5",
+    "description": "Open-weight mid-size uncensored, vision, reasoning model (6.8 GB GGUF) for local inference.",
+    "sizeMb": 6994,
+    "hfUrl": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/resolve/main/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:5:9b:defiant:fable:heretic:q4:k:m",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-5-4b-abliterated",
+    "name": "Qwen 3.5 4B Abliterated",
+    "family": "Qwen 3.5",
+    "description": "Open-weight compact uncensored, vision, reasoning, tool-calling model (2.7 GB GGUF) for local inference.",
+    "sizeMb": 2775,
+    "hfUrl": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+    "mmprojUrl": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-4B-abliterated.mmproj-Q8_0.gguf",
+    "ollamaTag": "qwen:3:5:4b:abliterated",
+    "isUncensored": true,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored",
+      "vision",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "lfm-2-5-2-6b-heretic",
+    "name": "LFM 2.5 2.6B Heretic",
+    "family": "LFM 2.5",
+    "description": "Open-weight compact uncensored model (1.7 GB GGUF) for local inference.",
+    "sizeMb": 1710,
+    "hfUrl": "https://huggingface.co/Abiray/LFM2.5-2.6B-Heretic-Abliterated-GGUF/resolve/main/LFM2.5-2.6B-heretic-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm:2:5:2:6b:heretic",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "uncensored",
+      "fast"
+    ]
+  },
+  {
+    "id": "artemis-31b-v1-2",
+    "name": "Artemis 31B v1.2",
+    "family": "Artemis 31B",
+    "description": "Open-weight desktop vision model (19.5 GB GGUF) for local inference.",
+    "sizeMb": 19988,
+    "hfUrl": "https://huggingface.co/bartowski/TheDrummer_Artemis-31B-v1.2-GGUF/resolve/main/TheDrummer_Artemis-31B-v1.2-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "artemis:31b:v1:2",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "orion-26b-moe-v1-1",
+    "name": "Orion 26B MoE v1.1",
+    "family": "Orion 26B",
+    "description": "Open-weight desktop vision model (18.0 GB GGUF) for local inference.",
+    "sizeMb": 18401,
+    "hfUrl": "https://huggingface.co/bartowski/TheDrummer_Orion-26B-A4B-v1.1-GGUF/resolve/main/TheDrummer_Orion-26B-A4B-v1.1-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "orion:26b:moe:v1:1",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "gpt-oss-120b-abliterated",
+    "name": "GPT-OSS 120B Abliterated",
+    "family": "GPT-OSS 120B",
+    "description": "Open-weight workstation uncensored, tool-calling model (87.8 GB GGUF) for local inference.",
+    "sizeMb": 89958,
+    "hfUrl": "https://huggingface.co/mradermacher/gpt-oss-120b-abliterated-GGUF/resolve/main/gpt-oss-120b-abliterated.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gpt:oss:120b:abliterated",
+    "isUncensored": true,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "uncensored"
+    ]
+  },
+  {
+    "id": "phi-4-mini",
+    "name": "Phi-4 Mini",
+    "family": "Phi-4 Mini",
+    "description": "Open-weight compact tool-calling model (2.4 GB GGUF) for local inference.",
+    "sizeMb": 2458,
+    "hfUrl": "https://huggingface.co/lmstudio-community/Phi-4-mini-instruct-GGUF/resolve/main/Phi-4-mini-instruct-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "phi:4:mini",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "gemma-4-31b",
+    "name": "Gemma 4 31B",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop vision, tool-calling model (17.0 GB GGUF) for local inference.",
+    "sizeMb": 17408,
+    "hfUrl": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/main/gemma-4-31B-it-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:31b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-26b-moe",
+    "name": "Gemma 4 26B MoE",
+    "family": "Gemma 4",
+    "description": "Open-weight desktop vision, tool-calling model (16.0 GB GGUF) for local inference.",
+    "sizeMb": 16384,
+    "hfUrl": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q4_K_XL.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:26b:moe",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "gemma-4-12b-q4",
+    "name": "Gemma 4 12B (Q4)",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size vision, tool-calling model (7.0 GB GGUF) for local inference.",
+    "sizeMb": 7168,
+    "hfUrl": "https://huggingface.co/lmstudio-community/gemma-4-12b-it-GGUF/resolve/main/gemma-4-12B-it-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:12b:q4",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-e4b",
+    "name": "Gemma 4 E4B",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size vision model (5.0 GB GGUF) for local inference.",
+    "sizeMb": 5120,
+    "hfUrl": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:e4b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma-4-e2b",
+    "name": "Gemma 4 E2B",
+    "family": "Gemma 4",
+    "description": "Open-weight compact vision model (3.0 GB GGUF) for local inference.",
+    "sizeMb": 3072,
+    "hfUrl": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/main/gemma-4-E2B-it-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:e2b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b",
+    "name": "Qwen 3.8 27B",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop vision, reasoning, tool-calling model (16.5 GB GGUF) for local inference.",
+    "sizeMb": 16896,
+    "hfUrl": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-8-27b-ud-q4-k-xl",
+    "name": "Qwen 3.8 27B UD-Q4_K_XL",
+    "family": "Qwen 3.8",
+    "description": "Open-weight desktop vision, reasoning, tool-calling model (17.6 GB GGUF) for local inference.",
+    "sizeMb": 18022,
+    "hfUrl": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:27b:ud:q4:k:xl",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen-3-6-27b",
+    "name": "Qwen 3.6 27B",
+    "family": "Qwen 3.6",
+    "description": "Open-weight desktop vision, reasoning, tool-calling model (16.0 GB GGUF) for local inference.",
+    "sizeMb": 16384,
+    "hfUrl": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF/resolve/main/Qwen3.6-27B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:6:27b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "holo-3-1-9b",
+    "name": "Holo 3.1 9B",
+    "family": "Holo 3.1",
+    "description": "Open-weight mid-size vision model (5.2 GB GGUF) for local inference.",
+    "sizeMb": 5366,
+    "hfUrl": "https://huggingface.co/mradermacher/Holo-3.1-9B-GGUF/resolve/main/Holo-3.1-9B.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "holo:3:1:9b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "gpt-oss-20b",
+    "name": "GPT-OSS 20B",
+    "family": "GPT-OSS 20B",
+    "description": "Open-weight desktop tool-calling model (11.0 GB GGUF) for local inference.",
+    "sizeMb": 11264,
+    "hfUrl": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gpt:oss:20b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "qwen3-coder-30b",
+    "name": "Qwen3-Coder 30B",
+    "family": "Qwen3-Coder 30B",
+    "description": "Open-weight desktop coding, reasoning, tool-calling model (17.0 GB GGUF) for local inference.",
+    "sizeMb": 17408,
+    "hfUrl": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF/resolve/main/Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:coder:30b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "coding",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "qwen3-coder-next",
+    "name": "Qwen3-Coder-Next",
+    "family": "Qwen3-Coder-Next",
+    "description": "Open-weight workstation coding, reasoning, tool-calling model (45.0 GB GGUF) for local inference.",
+    "sizeMb": 46080,
+    "hfUrl": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/main/Qwen3-Coder-Next-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen3:coder:next",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "coding",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "glm-4-7-flash-q4",
+    "name": "GLM 4.7 Flash Q4",
+    "family": "GLM 4.7",
+    "description": "Open-weight desktop reasoning, tool-calling model (18.0 GB GGUF) for local inference.",
+    "sizeMb": 18432,
+    "hfUrl": "https://huggingface.co/bartowski/zai-org_GLM-4.7-Flash-GGUF/resolve/main/zai-org_GLM-4.7-Flash-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "glm:4:7:flash:q4",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "llama-3-3-70b",
+    "name": "Llama 3.3 70B",
+    "family": "Llama 3.3",
+    "description": "Open-weight workstation tool-calling model (42.0 GB GGUF) for local inference.",
+    "sizeMb": 43008,
+    "hfUrl": "https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF/resolve/main/Llama-3.3-70B-Instruct-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "llama:3:3:70b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "agents-a1-35b",
+    "name": "Agents A1 35B",
+    "family": "Agents A1",
+    "description": "Open-weight desktop vision, tool-calling model (20.0 GB GGUF) for local inference.",
+    "sizeMb": 20480,
+    "hfUrl": "https://huggingface.co/InternScience/Agents-A1-Q4_K_M-GGUF/resolve/main/Agents-A1-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "agents:a1:35b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "agents-a1-4b",
+    "name": "Agents A1 4B",
+    "family": "Agents A1",
+    "description": "Open-weight compact vision, tool-calling model (2.5 GB GGUF) for local inference.",
+    "sizeMb": 2560,
+    "hfUrl": "https://huggingface.co/InternScience/Agents-A1-4B-Q4_K_M-GGUF/resolve/main/Agents-A1-4B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "agents:a1:4b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "lfm-2-5-8b-moe",
+    "name": "LFM 2.5 8B MoE",
+    "family": "LFM 2.5",
+    "description": "Open-weight mid-size tool-calling model (4.8 GB GGUF) for local inference.",
+    "sizeMb": 4915,
+    "hfUrl": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B-GGUF/resolve/main/LFM2.5-8B-A1B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm:2:5:8b:moe",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "minicpm-v-4-6",
+    "name": "MiniCPM-V 4.6",
+    "family": "MiniCPM-V 4.6",
+    "description": "Open-weight compact vision, tool-calling model (2.7 GB GGUF) for local inference.",
+    "sizeMb": 2765,
+    "hfUrl": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/resolve/main/NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "minicpm:v:4:6",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen-3-5-9b-deepseek-v4-distill",
+    "name": "Qwen 3.5 9B DeepSeek V4 Distill",
+    "family": "Qwen 3.5",
+    "description": "Open-weight mid-size vision, reasoning, tool-calling model (5.3 GB GGUF) for local inference.",
+    "sizeMb": 5427,
+    "hfUrl": "https://huggingface.co/Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF/resolve/main/Qwen3.5-9B-DeepSeek-V4-Flash-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:5:9b:deepseek:v4:distill",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "mistral-medium-3-5-128b",
+    "name": "Mistral Medium 3.5 128B",
+    "family": "Mistral Medium",
+    "description": "Open-weight workstation vision, tool-calling model (45.0 GB GGUF) for local inference.",
+    "sizeMb": 46080,
+    "hfUrl": "https://huggingface.co/unsloth/Mistral-Medium-3.5-128B-GGUF/resolve/main/Mistral-Medium-3.5-128B-UD-Q2_K_XL.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mistral:medium:3:5:128b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "deepseek-v4-flash-0731-iq1",
+    "name": "DeepSeek V4 Flash 0731 IQ1",
+    "family": "DeepSeek V4",
+    "description": "Open-weight workstation reasoning, tool-calling model (82.5 GB GGUF) for local inference.",
+    "sizeMb": 84480,
+    "hfUrl": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/resolve/main/UD-IQ1_S/DeepSeek-V4-Flash-0731-UD-IQ1_S-00001-of-00003.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek:v4:flash:0731:iq1",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "deepseek-v4-flash-0731-q4",
+    "name": "DeepSeek V4 Flash 0731 Q4",
+    "family": "DeepSeek V4",
+    "description": "Open-weight workstation reasoning, tool-calling model (155.0 GB GGUF) for local inference.",
+    "sizeMb": 158720,
+    "hfUrl": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/resolve/main/UD-Q4_K_XL/DeepSeek-V4-Flash-0731-UD-Q4_K_XL-00001-of-00005.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "deepseek:v4:flash:0731:q4",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "glm-5-3-744b-iq1",
+    "name": "GLM 5.3 744B IQ1",
+    "family": "GLM 5.3",
+    "description": "Open-weight workstation reasoning, tool-calling model (216.7 GB GGUF) for local inference.",
+    "sizeMb": 221901,
+    "hfUrl": "https://huggingface.co/unsloth/GLM-5.3-GGUF/resolve/main/UD-IQ1_S/GLM-5.3-UD-IQ1_S-00001-of-00006.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "glm:5:3:744b:iq1",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "kimi-k2-7-code-1t",
+    "name": "Kimi K2.7 Code 1T",
+    "family": "Kimi K2.7",
+    "description": "Open-weight workstation vision, coding, tool-calling model (371.0 GB GGUF) for local inference.",
+    "sizeMb": 379904,
+    "hfUrl": "https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF/resolve/main/UD-Q2_K_XL/Kimi-K2.7-Code-UD-Q2_K_XL-00001-of-00008.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "kimi:k2:7:code:1t",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "coding"
+    ]
+  },
+  {
+    "id": "ornith-1-5-9b",
+    "name": "Ornith 1.5 9B",
+    "family": "Ornith 1.5",
+    "description": "Open-weight mid-size vision, coding, tool-calling model (5.8 GB GGUF) for local inference.",
+    "sizeMb": 5919,
+    "hfUrl": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF/resolve/main/Ornith-1.5-9B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ornith:1:5:9b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "coding"
+    ]
+  },
+  {
+    "id": "ornith-1-5-35b-moe",
+    "name": "Ornith 1.5 35B MoE",
+    "family": "Ornith 1.5",
+    "description": "Open-weight workstation vision, coding, tool-calling model (21.7 GB GGUF) for local inference.",
+    "sizeMb": 22231,
+    "hfUrl": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF/resolve/main/Ornith-1.5-35B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ornith:1:5:35b:moe",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "coding",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen-3-8-35b-moe-distill",
+    "name": "Qwen 3.8 35B MoE Distill",
+    "family": "Qwen 3.8",
+    "description": "Open-weight workstation vision, reasoning, tool-calling model (21.7 GB GGUF) for local inference.",
+    "sizeMb": 22231,
+    "hfUrl": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF/resolve/main/Qwen3.8-35B-A3B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:8:35b:moe:distill",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "ibm-granite-4-2-3b",
+    "name": "IBM Granite 4.2 3B",
+    "family": "IBM Granite",
+    "description": "Open-weight compact tool-calling model (2.2 GB GGUF) for local inference.",
+    "sizeMb": 2294,
+    "hfUrl": "https://huggingface.co/lmstudio-community/granite-4.2-3b-GGUF/resolve/main/granite-4.2-3b-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ibm:granite:4:2:3b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "ibm-granite-4-2-8b",
+    "name": "IBM Granite 4.2 8B",
+    "family": "IBM Granite",
+    "description": "Open-weight mid-size tool-calling model (5.3 GB GGUF) for local inference.",
+    "sizeMb": 5478,
+    "hfUrl": "https://huggingface.co/ibm-granite/granite-4.2-8b-GGUF/resolve/main/granite-4.2-8b-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ibm:granite:4:2:8b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "ibm-granite-4-2-30b",
+    "name": "IBM Granite 4.2 30B",
+    "family": "IBM Granite",
+    "description": "Open-weight desktop tool-calling model (17.7 GB GGUF) for local inference.",
+    "sizeMb": 18145,
+    "hfUrl": "https://huggingface.co/ibm-granite/granite-4.2-30b-GGUF/resolve/main/granite-4.2-30b-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ibm:granite:4:2:30b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "nemotron-3-5-lightning-30b",
+    "name": "Nemotron 3.5 Lightning 30B",
+    "family": "Nemotron 3.5",
+    "description": "Open-weight workstation reasoning, tool-calling model (25.3 GB GGUF) for local inference.",
+    "sizeMb": 25876,
+    "hfUrl": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/resolve/main/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "nemotron:3:5:lightning:30b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "gemma-4-12b-qat",
+    "name": "Gemma 4 12B QAT",
+    "family": "Gemma 4",
+    "description": "Open-weight mid-size vision, tool-calling model (7.0 GB GGUF) for local inference.",
+    "sizeMb": 7148,
+    "hfUrl": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gemma:4:12b:qat",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "lfm3-1-7b",
+    "name": "LFM3 1.7B",
+    "family": "LFM3 1.7B",
+    "description": "Open-weight compact tool-calling model (1.0 GB GGUF) for local inference.",
+    "sizeMb": 1044,
+    "hfUrl": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/main/LFM3-1.7B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm3:1:7b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "lfm3-1-7b-qad-q4-0",
+    "name": "LFM3 1.7B QAD Q4_0",
+    "family": "LFM3 1.7B",
+    "description": "Open-weight compact tool-calling model (1.0 GB GGUF) for local inference.",
+    "sizeMb": 1004,
+    "hfUrl": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/main/LFM3-1.7B-QAD-Q4_0.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm3:1:7b:qad:q4:0",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "lfm3-vl-2b",
+    "name": "LFM3 VL 2B",
+    "family": "LFM3 VL",
+    "description": "Open-weight compact vision model (1.0 GB GGUF) for local inference.",
+    "sizeMb": 1044,
+    "hfUrl": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/main/LFM3-VL-2B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm3:vl:2b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "lfm3-omni-2b",
+    "name": "LFM3 Omni 2B",
+    "family": "LFM3 Omni",
+    "description": "Open-weight compact vision model (1.0 GB GGUF) for local inference.",
+    "sizeMb": 1044,
+    "hfUrl": "https://huggingface.co/LiquidAI/LFM3-Omni-2B-GGUF/resolve/main/LFM3-Omni-2B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm3:omni:2b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "lfm3-audio-2b",
+    "name": "LFM3 Audio 2B",
+    "family": "LFM3 Audio",
+    "description": "Open-weight compact general-purpose model (1.0 GB GGUF) for local inference.",
+    "sizeMb": 1044,
+    "hfUrl": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF/resolve/main/LFM3-Audio-2B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "lfm3:audio:2b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "frognano-4b",
+    "name": "FrogNano 4B",
+    "family": "FrogNano 4B",
+    "description": "Open-weight compact vision model (2.8 GB GGUF) for local inference.",
+    "sizeMb": 2867,
+    "hfUrl": "https://huggingface.co/bartowski/FrogNano-4B-2609-GGUF/resolve/main/FrogNano-4B-2609-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "frognano:4b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "qwen-3-5-4b",
+    "name": "Qwen 3.5 4B",
+    "family": "Qwen 3.5",
+    "description": "Open-weight compact vision, reasoning, tool-calling model (2.7 GB GGUF) for local inference.",
+    "sizeMb": 2806,
+    "hfUrl": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "qwen:3:5:4b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "reasoning",
+      "fast"
+    ]
+  },
+  {
+    "id": "mimo-v2-6-distill-9b",
+    "name": "MiMo V2.6 Distill 9B",
+    "family": "MiMo V2.6",
+    "description": "Open-weight mid-size vision model (5.8 GB GGUF) for local inference.",
+    "sizeMb": 5980,
+    "hfUrl": "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mimo:v2:6:distill:9b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "ministral-3-3b",
+    "name": "Ministral 3 3B",
+    "family": "Ministral 3",
+    "description": "Open-weight compact vision, tool-calling model (2.1 GB GGUF) for local inference.",
+    "sizeMb": 2202,
+    "hfUrl": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/main/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ministral:3:3b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "ministral-3-8b",
+    "name": "Ministral 3 8B",
+    "family": "Ministral 3",
+    "description": "Open-weight mid-size vision, tool-calling model (5.2 GB GGUF) for local inference.",
+    "sizeMb": 5325,
+    "hfUrl": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/main/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ministral:3:8b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "ministral-3-14b",
+    "name": "Ministral 3 14B",
+    "family": "Ministral 3",
+    "description": "Open-weight mid-size vision, tool-calling model (8.2 GB GGUF) for local inference.",
+    "sizeMb": 8438,
+    "hfUrl": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512-GGUF/resolve/main/Ministral-3-14B-Instruct-2512-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "ministral:3:14b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  },
+  {
+    "id": "devstral-small-2-24b",
+    "name": "Devstral Small 2 24B",
+    "family": "Devstral Small",
+    "description": "Open-weight desktop vision, coding, tool-calling model (14.3 GB GGUF) for local inference.",
+    "sizeMb": 14674,
+    "hfUrl": "https://huggingface.co/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF/resolve/main/Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "devstral:small:2:24b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision",
+      "coding"
+    ]
+  },
+  {
+    "id": "mistral-small-4-119b",
+    "name": "Mistral Small 4 119B",
+    "family": "Mistral Small",
+    "description": "Open-weight workstation vision, tool-calling model (40.2 GB GGUF) for local inference.",
+    "sizeMb": 41165,
+    "hfUrl": "https://huggingface.co/unsloth/Mistral-Small-4-119B-2603-GGUF/resolve/main/Mistral-Small-4-119B-2603-UD-Q2_K_XL.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mistral:small:4:119b",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "vision"
+    ]
+  },
+  {
+    "id": "mistral-small-4-119b-ud-q4-k-m",
+    "name": "Mistral Small 4 119B UD-Q4_K_M",
+    "family": "Mistral Small",
+    "description": "Open-weight workstation tool-calling model (73.8 GB GGUF) for local inference.",
+    "sizeMb": 75530,
+    "hfUrl": "https://huggingface.co/unsloth/Mistral-Small-4-119B-2603-GGUF/resolve/main/UD-Q4_K_M/Mistral-Small-4-119B-2603-UD-Q4_K_M-00001-of-00003.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "mistral:small:4:119b:ud:q4:k:m",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "gpt-oss-120b",
+    "name": "GPT-OSS 120B",
+    "family": "GPT-OSS 120B",
+    "description": "Open-weight workstation reasoning, tool-calling model (62.8 GB GGUF) for local inference.",
+    "sizeMb": 64276,
+    "hfUrl": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF/resolve/main/Q4_K_M/gpt-oss-120b-Q4_K_M-00001-of-00002.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "gpt:oss:120b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "hermes-3-llama-3-2-3b",
+    "name": "Hermes 3 Llama 3.2 3B",
+    "family": "Hermes 3",
+    "description": "Open-weight compact tool-calling model (2.0 GB GGUF) for local inference.",
+    "sizeMb": 2048,
+    "hfUrl": "https://huggingface.co/mradermacher/Hermes-3-Llama-3.2-3B-GGUF/resolve/main/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "hermes:3:llama:3:2:3b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general",
+      "fast"
+    ]
+  },
+  {
+    "id": "hermes-4-3-36b",
+    "name": "Hermes 4.3 36B",
+    "family": "Hermes 4.3",
+    "description": "Open-weight workstation tool-calling model (21.8 GB GGUF) for local inference.",
+    "sizeMb": 22282,
+    "hfUrl": "https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF/resolve/main/hermes-4_3_36b-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "hermes:4:3:36b",
+    "isUncensored": false,
+    "supportsVision": false,
+    "supportsNativeTools": true,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "id": "holo4-35b-moe",
+    "name": "Holo4 35B MoE",
+    "family": "Holo4 35B",
+    "description": "Open-weight workstation vision model (22.3 GB GGUF) for local inference.",
+    "sizeMb": 22856,
+    "hfUrl": "https://huggingface.co/bartowski/Hcompany_Holo4-35B-A3B-GGUF/resolve/main/Hcompany_Holo4-35B-A3B-Q4_K_M.gguf",
+    "mmprojUrl": null,
+    "ollamaTag": "holo4:35b:moe",
+    "isUncensored": false,
+    "supportsVision": true,
+    "supportsNativeTools": false,
+    "tags": [
+      "general",
+      "vision",
+      "fast"
+    ]
+  }
+]

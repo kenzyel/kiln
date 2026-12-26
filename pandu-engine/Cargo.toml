@@ -1,0 +1,19 @@
+[package]
+name="kiln-deskdive"
+edition="2024"
+version="0.1.0"
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+base64 = "0.23"
+reqwest = {version = "0.12", default-features = false, features = ["json"]}
+deskdive={path="../vendor/deskdive"}
+futures = { version = "0.3", default-features = false, features = ["std", "async-await"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "process", "io-std", "io-util", "net", "signal", "fs"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_Media_Audio", "Win32_System_Com", "Win32_System_LibraryLoader", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+# The Kiln Windows updater builds the adapter with the dev profile. Optimize
+# image resizing/encoding without modifying the upstream DeskDive package.
+[profile.dev.package.image]
+opt-level = 3

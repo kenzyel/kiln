@@ -1,0 +1,702 @@
+[
+  {
+    "id": "dreamshaper-8-sd15",
+    "name": "DreamShaper 8 (SD 1.5)",
+    "lane": "image",
+    "description": "Fast, uncensored SD 1.5 checkpoint (2.1 GB) for 4-6 GB VRAM GPUs. Required base checkpoint for AnimateDiff Lightning video.",
+    "totalSizeMb": 2130,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Lykon/DreamShaper/resolve/main/DreamShaper_8_pruned.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "DreamShaper_8_pruned.safetensors",
+        "sizeMb": 2130
+      }
+    ]
+  },
+  {
+    "id": "juggernaut-xl-v9",
+    "name": "Juggernaut XL v9",
+    "lane": "image",
+    "description": "Photorealistic, uncensored SDXL checkpoint with crisp lighting and natural textures for 6 GB+ GPUs.",
+    "totalSizeMb": 6460,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/RunDiffusion/Juggernaut-XL-v9/resolve/main/Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+        "sizeMb": 6460
+      }
+    ]
+  },
+  {
+    "id": "dreamshaper-xl-turbo-v2",
+    "name": "DreamShaper XL Turbo v2",
+    "lane": "image",
+    "description": "Fast 6-step uncensored SDXL Turbo checkpoint suited for stylized art, concept design, and rapid iteration.",
+    "totalSizeMb": 6460,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Lykon/dreamshaper-xl-v2-turbo/resolve/main/DreamShaperXL_Turbo_v2_1.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "DreamShaperXL_Turbo_v2_1.safetensors",
+        "sizeMb": 6460
+      }
+    ]
+  },
+  {
+    "id": "pony-diffusion-v6-xl",
+    "name": "Pony Diffusion V6 XL",
+    "lane": "image",
+    "description": "Uncensored SDXL illustration and anime checkpoint with broad LoRA ecosystem support for 6-8 GB GPUs.",
+    "totalSizeMb": 6620,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/AstraliteHeart/pony-diffusion-v6/resolve/main/v6.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "ponyDiffusionV6XL.safetensors",
+        "sizeMb": 6620
+      }
+    ]
+  },
+  {
+    "id": "flux-1-schnell-gguf-q4",
+    "name": "FLUX.1 schnell (GGUF Q4)",
+    "lane": "image",
+    "description": "4-step FLUX.1 schnell quantized to Q4_K_S GGUF with un-gated T5-XXL, CLIP-L, and VAE for 6-8 GB GPUs.",
+    "totalSizeMb": 6840,
+    "isUncensored": false,
+    "requiredNodes": [
+      "UnetLoaderGGUF"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/city96/FLUX.1-schnell-gguf/resolve/main/flux1-schnell-Q4_K_S.gguf",
+        "targetSubdir": "unet",
+        "filename": "flux1-schnell-Q4_K_S.gguf",
+        "sizeMb": 4420
+      },
+      {
+        "url": "https://huggingface.co/city96/t5-v1_1-xxl-encoder-gguf/resolve/main/t5-v1_1-xxl-encoder-Q4_K_S.gguf",
+        "targetSubdir": "text_encoders",
+        "filename": "t5-v1_1-xxl-encoder-Q4_K_S.gguf",
+        "sizeMb": 1850
+      },
+      {
+        "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/clip_l.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "clip_l.safetensors",
+        "sizeMb": 246
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Lumina_Image_2.0_Repackaged/resolve/main/split_files/vae/ae.safetensors",
+        "targetSubdir": "vae",
+        "filename": "ae.safetensors",
+        "sizeMb": 324
+      }
+    ]
+  },
+  {
+    "id": "flux-1-dev-fp8",
+    "name": "FLUX.1 Dev (FP8)",
+    "lane": "image",
+    "description": "High-fidelity 12B FLUX.1 Dev FP8 bundle for 12-16 GB VRAM GPUs with sharp prompt adherence and typography.",
+    "totalSizeMb": 14300,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/flux1-dev/resolve/main/flux1-dev-fp8.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "flux1-dev-fp8.safetensors",
+        "sizeMb": 14300
+      }
+    ]
+  },
+  {
+    "id": "hidream-i1-full-fp8",
+    "name": "HiDream-I1 Full (FP8)",
+    "lane": "image",
+    "description": "Workstation 17B open-weights image generator delivering studio photorealism on 16-24 GB VRAM GPUs.",
+    "totalSizeMb": 17200,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/HiDream-I1_ComfyUI/resolve/main/split_files/diffusion_models/hidream_i1_full_fp8.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "hidream_i1_full_fp8.safetensors",
+        "sizeMb": 17200
+      }
+    ]
+  },
+  {
+    "id": "animatediff-lightning-4step",
+    "name": "AnimateDiff Lightning 4-Step",
+    "lane": "video",
+    "description": "Compact 4-step motion module + DreamShaper 8 SD 1.5 base for fast 6-8 GB VRAM text-to-video and looping animation clips.",
+    "totalSizeMb": 3040,
+    "isUncensored": true,
+    "requiredNodes": [
+      "ADE_LoadAnimateDiffModel"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/ByteDance/AnimateDiff-Lightning/resolve/main/animatediff_lightning_4step_comfyui.safetensors",
+        "targetSubdir": "animatediff_models",
+        "filename": "animatediff_lightning_4step_comfyui.safetensors",
+        "sizeMb": 910
+      },
+      {
+        "url": "https://huggingface.co/Lykon/DreamShaper/resolve/main/DreamShaper_8_pruned.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "DreamShaper_8_pruned.safetensors",
+        "sizeMb": 2130
+      }
+    ]
+  },
+  {
+    "id": "framepack-f1",
+    "name": "FramePack F1 (Image-to-Video)",
+    "lane": "video",
+    "description": "Progressive image-to-video diffusion bundle designed to animate stills smoothly on 6-8 GB VRAM GPUs.",
+    "totalSizeMb": 14756,
+    "isUncensored": false,
+    "requiredNodes": [
+      "FramePackSampler"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Kijai/HunyuanVideo_comfy/resolve/main/FramePackI2V_HY_bf16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "FramePackI2V_HY_bf16.safetensors",
+        "sizeMb": 4380
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/sigclip_vision_384/resolve/main/sigclip_vision_patch14_384.safetensors",
+        "targetSubdir": "clip_vision",
+        "filename": "sigclip_vision_patch14_384.safetensors",
+        "sizeMb": 810
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_repackaged/resolve/main/split_files/vae/hunyuan_video_vae_bf16.safetensors",
+        "targetSubdir": "vae",
+        "filename": "hunyuan_video_vae_bf16.safetensors",
+        "sizeMb": 230
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_repackaged/resolve/main/split_files/text_encoders/clip_l.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "clip_l.safetensors",
+        "sizeMb": 246
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_repackaged/resolve/main/split_files/text_encoders/llava_llama3_fp8_scaled.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "llava_llama3_fp8_scaled.safetensors",
+        "sizeMb": 9090
+      }
+    ]
+  },
+  {
+    "id": "wan-2-1-1-3b-fp8",
+    "name": "Wan 2.1 T2V 1.3B (FP8)",
+    "lane": "video",
+    "description": "Lightweight Wan 2.1 1.3B text-to-video diffusion model with UMT5 encoder and Wan VAE for 8-10 GB GPUs.",
+    "totalSizeMb": 8150,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/diffusion_models/wan2.1_t2v_1.3B_bf16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "wan2.1_t2v_1.3B_bf16.safetensors",
+        "sizeMb": 2840
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "sizeMb": 5060
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+        "targetSubdir": "vae",
+        "filename": "wan_2.1_vae.safetensors",
+        "sizeMb": 250
+      }
+    ]
+  },
+  {
+    "id": "ltx-video-2b-dev",
+    "name": "LTX-Video 2B (Fast T2V / I2V)",
+    "lane": "video",
+    "description": "Real-time capable 2B video diffusion model for 12 GB+ GPUs with crisp motion and fast sampling.",
+    "totalSizeMb": 9600,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/main/ltx-video-2b-v0.9.5.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "ltx-video-2b-v0.9.5.safetensors",
+        "sizeMb": 9600
+      }
+    ]
+  },
+  {
+    "id": "hunyuan-video-fp8",
+    "name": "HunyuanVideo (FP8)",
+    "lane": "video",
+    "description": "High-consistency cinematic video diffusion model suited for 12-16 GB+ VRAM desktop GPUs.",
+    "totalSizeMb": 13400,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_repackaged/resolve/main/split_files/diffusion_models/hunyuan_video_t2v_720p_bf16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "hunyuan_video_t2v_720p_bf16.safetensors",
+        "sizeMb": 13170
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_repackaged/resolve/main/split_files/vae/hunyuan_video_vae_bf16.safetensors",
+        "targetSubdir": "vae",
+        "filename": "hunyuan_video_vae_bf16.safetensors",
+        "sizeMb": 230
+      }
+    ]
+  },
+  {
+    "id": "wan-2-1-14b-fp8",
+    "name": "Wan 2.1 T2V 14B (FP8)",
+    "lane": "video",
+    "description": "Flagship 14B Wan 2.1 text-to-video model delivering high motion fidelity on 16-24 GB+ VRAM workstations.",
+    "totalSizeMb": 19500,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/diffusion_models/wan2.1_t2v_14B_fp8_e4m3fn.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "wan2.1_t2v_14B_fp8_e4m3fn.safetensors",
+        "sizeMb": 14190
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "sizeMb": 5060
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+        "targetSubdir": "vae",
+        "filename": "wan_2.1_vae.safetensors",
+        "sizeMb": 250
+      }
+    ]
+  },
+  {
+    "id": "ace-step-1-5-turbo",
+    "name": "ACE Step 1.5 Turbo",
+    "lane": "music",
+    "description": "Fast local text-to-music diffusion model generating full instrumental or vocal tracks on 6-8 GB GPUs.",
+    "totalSizeMb": 3850,
+    "isUncensored": false,
+    "requiredNodes": [
+      "ACEStepGenerate"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/ACE-Step_ComfyUI_repackaged/resolve/main/all_in_one/ace_step_v1_3.5b.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "ace_step_v1_3.5b.safetensors",
+        "sizeMb": 3850
+      }
+    ]
+  },
+  {
+    "id": "triposr-3d",
+    "name": "TripoSR Image-to-3D",
+    "lane": "3d",
+    "description": "Single-image 3D mesh reconstruction exporting .glb and .obj assets locally on 6-8 GB GPUs.",
+    "totalSizeMb": 1680,
+    "isUncensored": true,
+    "requiredNodes": [
+      "TripoSRModelLoader",
+      "TripoSRSampler"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/stabilityai/TripoSR/resolve/main/model.ckpt",
+        "targetSubdir": "checkpoints",
+        "filename": "triposr_model.ckpt",
+        "sizeMb": 1680
+      }
+    ]
+  },
+  {
+    "id": "hunyuan3d-2-turbo",
+    "name": "Hunyuan3D 2.0 Turbo",
+    "lane": "3d",
+    "description": "High-resolution 3D shape and texture generator for 12-16 GB+ GPUs exporting game-ready .glb meshes.",
+    "totalSizeMb": 8400,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/tencent/Hunyuan3D-2/resolve/main/hunyuan3d-dit-v2-0/model.fp16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "hunyuan3d-dit-v2-0.fp16.safetensors",
+        "sizeMb": 8400
+      }
+    ]
+  },
+  {
+    "id": "realvisxl-v5-fp16",
+    "name": "RealVisXL V5 (Photorealistic)",
+    "lane": "image",
+    "description": "Photorealistic SDXL V5 checkpoint tuned for natural skin, portraits, and studio lighting on 6-8 GB GPUs.",
+    "totalSizeMb": 6620,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/SG161222/RealVisXL_V5.0/resolve/main/RealVisXL_V5.0_fp16.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "RealVisXL_V5.0_fp16.safetensors",
+        "sizeMb": 6620
+      }
+    ]
+  },
+  {
+    "id": "flux-2-klein-4b",
+    "name": "FLUX 2 Klein 4B",
+    "lane": "image",
+    "description": "Compact next-gen 4B FLUX 2 diffusion model designed for fast high-detail image generation on 8-10 GB GPUs.",
+    "totalSizeMb": 8200,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-4b/resolve/main/split_files/diffusion_models/flux-2-klein-base-4b.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "flux-2-klein-base-4b.safetensors",
+        "sizeMb": 8200
+      }
+    ]
+  },
+  {
+    "id": "z-image-turbo",
+    "name": "Z-Image Turbo (Unfiltered)",
+    "lane": "image",
+    "description": "Fast unfiltered Z-Image Turbo diffusion model for 10-16 GB VRAM GPUs.",
+    "totalSizeMb": 11800,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "z_image_turbo_bf16.safetensors",
+        "sizeMb": 11800
+      }
+    ]
+  },
+  {
+    "id": "qwen-image-2-1-int8",
+    "name": "Qwen-Image 2.1 (INT8)",
+    "lane": "image",
+    "description": "Generate and edit images in one model with strong typography rendering for 16-24 GB VRAM GPUs.",
+    "totalSizeMb": 16400,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "qwen_image_2.1_int8_convrot.safetensors",
+        "sizeMb": 16400
+      }
+    ]
+  },
+  {
+    "id": "noct-q-v4-unfiltered",
+    "name": "Noct Q V4 (Qwen-Image 2.1 Unfiltered)",
+    "lane": "image",
+    "description": "Community unfiltered finetune of Qwen-Image 2.1 (INT8) for 16-24 GB VRAM workstations.",
+    "totalSizeMb": 16400,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1/resolve/main/NoctQ_V4_int8_convrot.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "NoctQ_V4_int8_convrot.safetensors",
+        "sizeMb": 16400
+      }
+    ]
+  },
+  {
+    "id": "ernie-image-turbo",
+    "name": "ERNIE-Image Turbo (DiT 8B)",
+    "lane": "image",
+    "description": "8-step DiT 8B image generator built for sharp composition on 16-24 GB VRAM GPUs.",
+    "totalSizeMb": 16200,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/ERNIE-Image/resolve/main/diffusion_models/ernie-image-turbo.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "ernie-image-turbo.safetensors",
+        "sizeMb": 16200
+      }
+    ]
+  },
+  {
+    "id": "wan-2-2-ti2v-5b",
+    "name": "Wan 2.2 TI2V 5B (Text & Image to Video)",
+    "lane": "video",
+    "description": "Unified 5B Wan 2.2 text-to-video and image-to-video model for 12 GB+ VRAM GPUs.",
+    "totalSizeMb": 18146,
+    "isUncensored": false,
+    "requiredNodes": ["Wan22ImageToVideoLatent", "VHS_VideoCombine"],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "wan2.2_ti2v_5B_fp16.safetensors",
+        "sizeMb": 10000
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors",
+        "targetSubdir": "vae",
+        "filename": "wan2.2_vae.safetensors",
+        "sizeMb": 1410
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "sizeMb": 6736
+      }
+    ]
+  },
+  {
+    "id": "wan-14b-uncensored-q4",
+    "name": "Wan 14B Uncensored (GGUF Q4)",
+    "lane": "video",
+    "description": "Quantized Q4 uncensored Wan 14B video diffusion model for 12-16 GB VRAM GPUs.",
+    "totalSizeMb": 9800,
+    "isUncensored": true,
+    "requiredNodes": [
+      "UnetLoaderGGUF"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/NSFW-API/NSFW_Wan_14b/resolve/main/nsfw_wan_14b_e15_q4_k.gguf",
+        "targetSubdir": "unet",
+        "filename": "nsfw_wan_14b_e15_q4_k.gguf",
+        "sizeMb": 9800
+      }
+    ]
+  },
+  {
+    "id": "wan-2-2-rapid-aio-uncensored",
+    "name": "Wan 2.2 Rapid AIO (Uncensored I2V GGUF)",
+    "lane": "video",
+    "description": "Fast all-in-one uncensored Wan 2.2 Image-to-Video GGUF quantized for 12 GB+ GPUs.",
+    "totalSizeMb": 15710,
+    "isUncensored": true,
+    "requiredNodes": [
+      "UnetLoaderGGUF"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/desirel/WAN2.2-14B-Rapid-AllInOne-GGUF-NSFW-v10/resolve/main/wan2.2-i2v-rapid-aio-v10-nsfw-Q4_K_M.gguf",
+        "targetSubdir": "unet",
+        "filename": "wan2.2-i2v-rapid-aio-v10-nsfw-Q4_K_M.gguf",
+        "sizeMb": 10400
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "targetSubdir": "text_encoders",
+        "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "sizeMb": 5060
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+        "targetSubdir": "vae",
+        "filename": "wan_2.1_vae.safetensors",
+        "sizeMb": 250
+      }
+    ]
+  },
+  {
+    "id": "wan-2-2-s2v-14b-q4",
+    "name": "Wan 2.2 S2V 14B (Talking Character Q4)",
+    "lane": "video",
+    "description": "Speech-to-video talking character model quantized to Q4 GGUF for 10-12 GB+ VRAM GPUs.",
+    "totalSizeMb": 9600,
+    "isUncensored": false,
+    "requiredNodes": [
+      "UnetLoaderGGUF"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/QuantStack/Wan2.2-S2V-14B-GGUF/resolve/main/Wan2.2-S2V-14B-Q4_K_M.gguf",
+        "targetSubdir": "unet",
+        "filename": "Wan2.2-S2V-14B-Q4_K_M.gguf",
+        "sizeMb": 9600
+      }
+    ]
+  },
+  {
+    "id": "wan-vace-1-3b",
+    "name": "Wan 2.1 VACE 1.3B (Motion Control)",
+    "lane": "video",
+    "description": "Lightweight 1.3B video editing and motion-control model suited for 6-8 GB VRAM GPUs.",
+    "totalSizeMb": 3200,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/diffusion_models/wan2.1_vace_1.3B_fp16.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "wan2.1_vace_1.3B_fp16.safetensors",
+        "sizeMb": 3200
+      }
+    ]
+  },
+  {
+    "id": "ltx-2-5-22b-gguf-q4",
+    "name": "LTX 2.5 22B (Video + Sound, GGUF Q4)",
+    "lane": "video",
+    "description": "Audio-visual LTX 2.5 22B distilled video-with-sound model quantized to Q4_K_M for 16 GB+ VRAM.",
+    "totalSizeMb": 14200,
+    "isUncensored": false,
+    "requiredNodes": [
+      "UnetLoaderGGUF"
+    ],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/agosh/LTX-2.5-Comfy-GGUF/resolve/main/ltx-2.5-22b-distilled-transformer-bf16-Q4_K_M.gguf",
+        "targetSubdir": "unet",
+        "filename": "ltx-2.5-22b-distilled-transformer-bf16-Q4_K_M.gguf",
+        "sizeMb": 14200
+      }
+    ]
+  },
+  {
+    "id": "yue2-3b-music",
+    "name": "YuE2 3B (Songs from Style & Lyrics)",
+    "lane": "music",
+    "description": "Full-song local music and vocal generator from style tags and lyrics for 8-12 GB VRAM GPUs.",
+    "totalSizeMb": 5200,
+    "isUncensored": false,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/YuE2/resolve/main/checkpoints/yue2_3b_int8_convrot.safetensors",
+        "targetSubdir": "checkpoints",
+        "filename": "yue2_3b_int8_convrot.safetensors",
+        "sizeMb": 5200
+      }
+    ]
+  },
+  {
+    "id": "trellis-2-4b-3d",
+    "name": "TRELLIS.2 4B (Image-to-3D)",
+    "lane": "3d",
+    "description": "High-detail 4B Image-to-3D mesh and texture generator exporting PBR .glb assets on 12-16 GB VRAM.",
+    "totalSizeMb": 8900,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/TRELLIS.2/resolve/430a9d09b2416687018c8fe8edced2ad4858a439/diffusion_models/trellis_2_int8_convrot.safetensors",
+        "targetSubdir": "diffusion_models",
+        "filename": "trellis_2_int8_convrot.safetensors",
+        "sizeMb": 4600
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/TRELLIS.2/resolve/430a9d09b2416687018c8fe8edced2ad4858a439/vae/trellis_2_shape_vae_bf16.safetensors",
+        "targetSubdir": "vae",
+        "filename": "trellis_2_shape_vae_bf16.safetensors",
+        "sizeMb": 1800
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/TRELLIS.2/resolve/430a9d09b2416687018c8fe8edced2ad4858a439/vae/trellis_2_texture_vae_bf16.safetensors",
+        "targetSubdir": "vae",
+        "filename": "trellis_2_texture_vae_bf16.safetensors",
+        "sizeMb": 1600
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/TRELLIS.2/resolve/430a9d09b2416687018c8fe8edced2ad4858a439/clip_vision/dino_v3_vit_l.safetensors",
+        "targetSubdir": "clip_vision",
+        "filename": "dino_v3_vit_l.safetensors",
+        "sizeMb": 900
+      }
+    ]
+  },
+  {
+    "id": "realesrgan-x4plus",
+    "name": "Real-ESRGAN x4plus (4x Local Upscale)",
+    "lane": "image",
+    "description": "Fast 4x local image upscaler for sharpening textures, portraits, and artwork with minimal VRAM.",
+    "totalSizeMb": 67,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged/resolve/5fd49b7b278836f48af63ecd314d0f98ab336105/RealESRGAN_x4plus.safetensors",
+        "targetSubdir": "upscale_models",
+        "filename": "RealESRGAN_x4plus.safetensors",
+        "sizeMb": 67
+      }
+    ]
+  },
+  {
+    "id": "pixel-art-xl-lora",
+    "name": "Pixel Art XL (SDXL LoRA)",
+    "lane": "lora",
+    "description": "Crisp pixel-art style LoRA for SDXL checkpoints with clean edges and retro palettes.",
+    "totalSizeMb": 163,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/nerijs/pixel-art-xl/resolve/main/pixel-art-xl.safetensors",
+        "targetSubdir": "loras",
+        "filename": "pixel-art-xl.safetensors",
+        "sizeMb": 163
+      }
+    ]
+  },
+  {
+    "id": "wan-2-1-14b-speed-loras",
+    "name": "Wan 2.1 14B Speed LoRAs (4 Steps)",
+    "lane": "lora",
+    "description": "LightX2V 4-step distillation LoRA accelerating Wan 2.1 14B text-to-video generation.",
+    "totalSizeMb": 650,
+    "isUncensored": true,
+    "requiredNodes": [],
+    "artifacts": [
+      {
+        "url": "https://huggingface.co/lightx2v/Wan2.1-Distill-Loras/resolve/main/wan2.1_t2v_14b_lora_rank64_lightx2v_4step.safetensors",
+        "targetSubdir": "loras",
+        "filename": "wan2.1_t2v_14b_lora_rank64_lightx2v_4step.safetensors",
+        "sizeMb": 650
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+.pandu-host,.pandu-host body,.pandu-host #root{background:transparent!important;overflow:hidden}
+.dd-pandu{box-sizing:border-box;width:100%;padding:12px 15px;background:#101620;color:#edf6ff;font:14px/1.45 system-ui;border:1px solid #304154}
+.dd-preview{position:fixed;bottom:20px;right:20px;max-width:424px;z-index:999}
+.dd-pandu header,.dd-pandu form{display:flex;align-items:center;gap:8px}
+.dd-pandu header span{margin-right:auto;color:#83deec;font-size:12px}
+.dd-pandu form{background:#192332;border-radius:16px;padding:6px;margin-top:10px}
+.dd-pandu input{flex:1;min-width:0;color:inherit;padding:5px;background:transparent;border:0}
+.dd-pandu button{background:#26394c;border:0;border-radius:12px;color:inherit;padding:5px 10px;cursor:pointer}
+.dd-pandu form button:last-child{background:#8ad8ef;color:#101620}
+.dd-pandu button:disabled{opacity:.5}
+.dd-pandu small{display:block;margin-top:8px;color:#acbed2}
+.dd-pandu p{max-height:215px;overflow:auto;overflow-wrap:anywhere}
+
+.dd-pandu select{color:#a8e6f5;background:#162637;border:1px solid #304154;border-radius:8px;padding:4px 9px;max-width:100%;margin-top:6px}
+
+.dd-pandu .dd-auto{display:flex;align-items:center;gap:6px;font-size:12px;color:#ceddec;margin:8px 0 2px}.dd-pandu .dd-auto input{flex:none;accent-color:#85deee}
+
+.dd-pandu{background:radial-gradient(ellipse at 0 0,#23374d 0%,#101722 58%);border-color:#3c5268;padding:10px 13px}
+.dd-pandu header i{color:#84e5ff;font-style:normal;font-size:20px;filter:drop-shadow(0 0 7px #4fcfee)}
+.dd-pandu header strong{letter-spacing:.02em}
+.dd-pandu header button{background:transparent;color:#c8d5e4;padding:4px 7px}
+.dd-pandu header button:hover{background:#27405c}
+.dd-options:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;align-items:end;padding:8px 0}
+.dd-options label{font-size:12px;color:#aec5df}
+.dd-options select,.dd-options>input{width:100%;height:33px;background:#142235;border:1px solid #405168;border-radius:9px;color:#e3efff}
+.dd-pandu small{font-size:11px;line-height:1.35}
+.dd-pandu:has(.dd-options:not([hidden])) p{max-height:70px}
+
+.dd-pandu{border-radius:18px}
+.dd-pandu.dd-caption{display:flex;flex-direction:column-reverse;padding:5px;gap:7px;background:transparent;border:0}
+.dd-caption header{align-self:flex-end;background:#101c2af7;padding:5px 10px;border-radius:22px;border:1px solid #405569}
+.dd-caption header button{font-size:12px}
+.dd-caption p{margin:0;align-self:center;text-align:center;font:500 17px/1.45 system-ui;color:white;background:#09111def;border-radius:16px;padding:10px 16px;white-space:pre-wrap}

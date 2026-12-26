@@ -1,0 +1,81 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Pandu</title>
+<script>
+const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+let posts=Promise.resolve();
+function notify(text){
+  posts=posts.then(async()=>{
+    const response=await fetch(location.pathname+'/result',{method:'POST',body:text});
+    if(!response.ok)throw Error('closed');
+  }).catch(()=>window.close());
+}
+function begin(){
+  const track=new MediaStreamTrackGenerator({kind:'audio'});
+  const writer=track.writable.getWriter();
+  const speech=new Speech();
+  speech.lang='id-ID';
+  speech.continuous=true;
+  speech.interimResults=true;
+  let text='',pending='',ending=false,done=false,frames=0,previous='';
+  function finish(message){
+    if(done)return;
+    done=true;
+    track.stop();
+    notify(message);
+  }
+  speech.onresult=e=>{
+    if(done)return;
+    const all=Array.from(e.results);
+    const join=results=>results.map(r=>r[0].transcript.trim()).join(' ').trim();
+    text=join(all.filter(r=>r.isFinal));
+    pending=join(all.filter(r=>!r.isFinal));
+    const draft=join(all);
+    if(draft && draft!==previous){previous=draft;notify('partial:'+draft)}
+  };
+  speech.onerror=e=>finish('error:'+e.error);
+  speech.onend=()=>finish(ending && text && !pending?'final:'+text:'error:incomplete');
+  speech.start(track);
+  return {
+    async push(packet){
+      if(done)return;
+      const pcm=Uint8Array.from(atob(packet),x=>x.charCodeAt(0));
+      for(let i=0;i<2;i++){
+        const audio=new AudioData({format:'s16',sampleRate:16000,numberOfFrames:320,
+          numberOfChannels:1,timestamp:frames++*20000,data:pcm.subarray(i*640,i*640+640)});
+        try{await writer.write(audio)}finally{audio.close()}
+      }
+      if(frames===2)notify('started');
+    },
+    async end(){
+      ending=true;
+      speech.stop();
+      await writer.close().catch(()=>{});
+    }
+  };
+}
+async function listen(){
+  if(!Speech||!window.MediaStreamTrackGenerator||!window.AudioData)return notify('error:unsupported');
+  notify('ready');
+  const res=await fetch(location.pathname+'/audio',{cache:'no-store'});
+  if(!res.ok)throw Error('stream');
+  const reader=res.body.pipeThrough(new TextDecoderStream()).getReader();
+  let buffer='',turn;
+  for(;;){
+    const {done,value}=await reader.read();
+    if(done)return window.close();
+    buffer+=value;
+    let k;
+    while((k=buffer.indexOf('\n'))!==-1){
+      const packet=buffer.slice(0,k);
+      buffer=buffer.slice(k+1);
+      if(packet==='end'){
+        await turn.end();
+        turn=null;
+      }else{
+        turn??=begin();
+        await turn.push(packet);
+      }
+    }
+  }
+}
+listen().catch(()=>notify('error:stream'));
+</script></html>

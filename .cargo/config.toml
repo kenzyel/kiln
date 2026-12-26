@@ -1,0 +1,14 @@
+# Keep Windows debug/test builds small. Do not change the release profile.
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[env]
+TAURI_PROJECT_TEST_RUNNER = { value = "scripts/test-runner.cjs", relative = true, force = true }
+
+[target.x86_64-pc-windows-msvc]
+runner = ["node", "-e", "require(process.env.TAURI_PROJECT_TEST_RUNNER)", "--"]

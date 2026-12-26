@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button:not(:disabled),
+a[href] {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.font-mono-telemetry {
+  font-family: var(--font-mono);
+}
+
+.kiln-sidebar {
+  position: relative;
+  width: var(--sidebar-width);
+  border-right-color: var(--border-subtle);
+  transition: width var(--motion-fast), border-color var(--motion-fast);
+}
+.kiln-sidebar[data-dragging] { transition:none; user-select:none; }
+.sidebar-grip {
+  position:absolute; inset:0 0 0 auto; width:7px; z-index:10;
+  cursor:col-resize; touch-action:none;
+}
+.sidebar-grip:is(:hover,:focus-visible),[data-dragging]>.sidebar-grip {
+  box-shadow: inset -3px 0 var(--accent);
+}
+
+.kiln-sidebar[data-open='false'] {
+  width: 0;
+  border-right-color: transparent;
+  visibility: hidden;
+}
+
+@media (max-width: 767px) {
+  .kiln-sidebar[data-open='true'] {
+    position: fixed;
+    top: var(--rail-height);
+    bottom: var(--telemetry-height);
+    left: 0;
+    z-index: 40;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+
+  header[role='banner'],
+  header {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

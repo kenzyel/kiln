@@ -1,0 +1,101 @@
+/* Chat navigation is independent of the narrower tool panels. */
+#contextual-sidebar[data-tab=chat] {
+  --sidebar-width: min(88vw, clamp(249px, 23vw, 316px));
+  --cs-ink: color-mix(in srgb, var(--text-primary) 85%, var(--text-muted));
+  --cs-muted: var(--text-muted);
+  --cs-highlight: color-mix(in srgb, var(--text-primary) 9%, transparent);
+  --cs-hover: color-mix(in srgb, var(--text-primary) 6%, transparent);
+  --cs-row: 35px;
+  background: var(--bg-surface) !important;
+}
+[data-theme=dark] #contextual-sidebar[data-tab=chat] {
+  --cs-ink: #d8d8de;
+  --cs-muted: #999ba6;
+  background: #191a20 !important;
+}
+#contextual-sidebar[data-tab=chat] .cs-shell {
+  width: var(--sidebar-width);
+  height: 100%;
+  padding: 0;
+  gap: 0;
+  display: flex;
+  flex-direction: column;
+  color: var(--cs-ink);
+  font: 14px/1.4 'Segoe UI', system-ui, sans-serif;
+}
+.cs-shell button {display:flex;align-items:center;text-align:left;gap:10px;min-width:0;border-radius:10px}
+.cs-shell svg {flex:none}
+.cs-shell button:focus-visible {outline-offset:-2px}
+.cs-shell button span:last-child:not(.cs-count), .cs-box small {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.cs-top,.cs-foot,.cs-label,.cs-row {display:flex;align-items:center;flex-shrink:0}
+.cs-top {padding:12px 12px 9px;gap:3px}
+.cs-top .cs-name {margin-right:auto;font-size:20px;font-weight:650;letter-spacing:-.65px;padding:5px 7px;gap:6px}
+.cs-name svg,.cs-label svg {color:var(--cs-muted);width:15px}
+.cs-shell .cs-icon {flex:none;height:31px;width:31px;justify-content:center;color:var(--cs-muted)}
+.cs-icon[data-on=true],.cs-icon[aria-expanded=true] {color:var(--accent-link)}
+.cs-scroll {min-height:0;flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:var(--border-strong) transparent;padding:0 10px 14px}
+.cs-links>button,.cs-empty {width:100%;min-height:var(--cs-row);padding:5px 10px}
+.cs-links>button {font-weight:450}
+#contextual-sidebar .cs-links #btn-new-chat {
+  height:var(--cs-row);
+  font-size:inherit;
+  box-shadow:none;
+  background:none !important;
+  color:inherit !important;
+}
+#contextual-sidebar .cs-links #btn-new-chat:hover {background:var(--cs-hover) !important}
+.cs-links .cs-count {margin-left:auto;border-radius:50%;background:#3889d627;color:#449fe9;font-size:12px;font-weight:600;width:22px;line-height:22px;text-align:center}
+.cs-section {margin-top:20px}
+.cs-section + .cs-section {margin-top:19px}
+.cs-label {justify-content:space-between;color:var(--cs-muted);font-weight:600;letter-spacing:-.2px;min-height:32px;margin-bottom:3px}
+.cs-label>button:first-child {height:31px;gap:3px;padding-inline:10px 5px}
+.cs-label [aria-expanded=false] svg {transform:rotate(-90deg)}
+.cs-row {border-radius:10px;min-height:var(--cs-row);padding-right:4px;position:relative}
+.cs-row:hover,.cs-row:focus-within {background:var(--cs-hover)}
+.cs-row[data-current=true] {color:var(--text-primary);background:var(--cs-highlight)}
+#contextual-sidebar .cs-row>button:first-child {font-size:inherit;min-height:var(--cs-row);padding:4px 10px;flex:1;gap:10px;background:transparent}
+.cs-shell .cs-row .cs-icon {height:27px;width:27px;border-radius:7px}
+.cs-children .cs-row>button:first-child[data-select-thread] {padding-left:38px !important}
+.cs-thread .cs-progress {width:13px;height:13px;flex:none;border-radius:50%;margin-right:7px;border:2px solid var(--border-strong);border-top-color:var(--cs-ink);animation:cs-spin 1s linear infinite}
+@keyframes cs-spin {to{transform:rotate(360deg)}}
+@media (hover:hover) {
+  .cs-row:not(:hover,:focus-within) .cs-reveal {opacity:0;width:1px !important;height:1px !important}
+  .cs-row:is(:hover,:focus-within) .cs-progress {display:none}
+}
+.cs-shell .cs-empty {display:flex;align-items:center;gap:10px;font-size:13px;color:var(--cs-muted)}
+.cs-children .cs-empty {padding-left:38px}
+.cs-box {margin:3px 9px 7px;border-radius:12px;background:var(--cs-hover);padding:5px;overflow:hidden;flex-shrink:0}
+.cs-box>button,.cs-box small,.cs-box label {padding:7px 9px;font-size:13px;width:100%}
+.cs-box small {display:block;color:var(--cs-muted)}
+.cs-box label {display:flex;justify-content:space-between;align-items:center;gap:6px}
+.cs-box select {padding:3px 6px;background:var(--bg-input);border-radius:6px}
+.cs-shell #input-search-threads,.cs-dialog input,.cs-dialog select {
+  background:var(--bg-input);color:var(--text-primary);border:1px solid var(--border-strong);padding:8px 11px;border-radius:9px;
+}
+.cs-shell #input-search-threads {margin:2px 14px 4px;flex:none}
+.cs-foot {margin:0 9px;padding:9px 0;gap:2px}
+.cs-profile {flex:1;padding:5px 9px;color:var(--cs-muted)}
+.cs-avatar {display:grid;place-items:center;flex:none;border-radius:50%;background:linear-gradient(140deg,#fd7848,#d44340);width:24px;height:24px;font-size:10px;color:white;font-weight:600}
+.cs-foot .cs-icon svg {width:22px;height:22px}
+.cs-device {padding:4px 12px}
+.cs-dialog {border:1px solid var(--border-subtle);margin:auto;border-radius:19px;width:min(380px,94vw);background:var(--bg-surface);color:var(--text-primary);box-shadow:var(--shadow-popover)}
+.cs-dialog::backdrop {background:#06070c88;backdrop-filter:blur(3px)}
+.cs-dialog form {display:grid;gap:16px;padding:22px}
+.cs-dialog h2 {font-weight:650}
+.cs-dialog label,.cs-dialog p {display:grid;gap:5px;color:var(--text-secondary);font-size:13px;overflow-wrap:anywhere}
+.cs-dialog input,.cs-dialog select {width:100%;min-width:0;font-size:14px}
+.cs-buttons {display:flex;justify-content:flex-end;align-items:center;gap:6px;flex-wrap:wrap;margin-top:3px}
+.cs-buttons button {padding:8px 12px;font-weight:550;font-size:13px}
+.cs-buttons .cs-danger {color:var(--status-err);margin-right:auto;padding-left:2px}
+.cs-buttons .cs-primary {background:var(--accent);color:var(--accent-fg)}
+.cs-buttons .cs-remove {background:#bd3030;color:white}
+.cs-shell .cs-error {color:var(--status-err);overflow-wrap:anywhere;font-size:13px}
+#contextual-sidebar .cs-buttons button:hover {filter:brightness(1.12)}
+#contextual-sidebar .cs-primary:hover {background:var(--accent)}
+#contextual-sidebar .cs-remove:hover {background:#bd3030}
+@media (max-height:740px) {
+  #contextual-sidebar[data-tab=chat] {--cs-row:32px}
+  .cs-section {margin-top:14px}
+  .cs-top {padding-top:6px;padding-bottom:6px}
+}
+@media (prefers-reduced-motion:reduce) {.cs-thread .cs-progress {animation:none}}
